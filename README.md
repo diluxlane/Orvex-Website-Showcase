@@ -1,6 +1,6 @@
 # ORVEX — Design Studio
 
-An independent creative studio website. Concept project adapted by Zyberlane. Inspired by Jishnu Mondal.
+An independent creative studio website, adapted by Zyberlane. Inspired by Jishnu Mondal.
 
 **Live demo:** https://orvex-website-zyberlane.vercel.app
 
